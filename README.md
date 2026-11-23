@@ -1,4 +1,4 @@
-# 🐧 Ubuntu Linux & DevOps Master Learning Notes
+# 🐧 Linux-Ubuntu-Command Learning Notes 
 
 > **About This Guide:** A complete, step-by-step reference manual for **Ubuntu Linux & DevOps Engineering**. Synthesized from classroom lectures, lab assignments, and production server workflows—designed as a progressive learning roadmap from basic navigation to automated log forensics and server administration.
 
