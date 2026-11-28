@@ -457,4 +457,4 @@ This README is the complete quick reference. The original source notes remain av
 - `linux-devops-notes.md` — practical workflows and troubleshooting notes.
 - `linux.pdf` — PDF learning material.
 
-Recommended order: foundations → text and logs → users and permissions → packages and services → monitoring → networking → scripting → WSL.
+Recommended order: foundations → text and logs → users and permissions → packages and services → monitoring → networking → scripting → WSL
